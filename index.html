@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A demonstration static website for the University Cloud Services emulation task.">
+  <title>University Cloud Services</title>
+  <style>
+    :root { --navy:#10243a; --blue:#1769aa; --light:#f3f7fb; --ink:#263746; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:var(--light); line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:22px 8%; }
+    header .brand { font-size:1.15rem; font-weight:700; letter-spacing:.3px; }
+    nav { margin-top:10px; font-size:.92rem; color:#d7e7f6; }
+    .hero { padding:70px 8%; background:linear-gradient(120deg,#e8f2fb,#fff); }
+    .hero h1 { max-width:760px; margin:0 0 14px; color:var(--navy); font-size:clamp(2rem,5vw,3.3rem); line-height:1.15; }
+    .hero p { max-width:700px; font-size:1.08rem; }
+    .button { display:inline-block; margin-top:14px; padding:11px 19px; border-radius:5px; background:var(--blue); color:#fff; text-decoration:none; font-weight:700; }
+    main { padding:38px 8% 55px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+    .card { background:#fff; border:1px solid #dce5ed; border-radius:8px; padding:22px; box-shadow:0 4px 14px rgba(16,36,58,.05); }
+    .card h2 { margin-top:0; color:var(--navy); font-size:1.2rem; }
+    .status { display:inline-block; padding:4px 9px; border-radius:20px; background:#e5f5eb; color:#176b38; font-size:.82rem; font-weight:700; }
+    footer { background:var(--navy); color:#d7e7f6; text-align:center; padding:18px 8%; font-size:.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">UNIVERSITY CLOUD SERVICES</div>
+    <nav>Home&nbsp;&nbsp; | &nbsp;&nbsp;Services&nbsp;&nbsp; | &nbsp;&nbsp;About</nav>
+  </header>
+  <section class="hero">
+    <h1>Connected learning through cloud technology</h1>
+    <p>This demonstration website is hosted as a static cloud service on Render. It represents a simple university information portal accessed by a client inside an emulated Mininet network.</p>
+    <a class="button" href="#services">Explore services</a>
+  </section>
+  <main id="services">
+    <div class="cards">
+      <article class="card">
+        <h2>Learning resources</h2>
+        <p>Access course information, digital learning materials and academic resources through a central online portal.</p>
+        <span class="status">Available online</span>
+      </article>
+      <article class="card">
+        <h2>Student support</h2>
+        <p>Find guidance about student services, academic support and university information.</p>
+        <span class="status">Available online</span>
+      </article>
+      <article class="card">
+        <h2>Cloud infrastructure</h2>
+        <p>Static website content is deployed from a GitHub repository and delivered through Render's hosting platform.</p>
+        <span class="status">Cloud hosted</span>
+      </article>
+    </div>
+  </main>
+  <footer>Cloud Services Emulation Demonstration | Static website hosted on Render</footer>
+</body>
+</html>
